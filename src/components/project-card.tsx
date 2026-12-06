@@ -1,21 +1,27 @@
 import { motion } from "framer-motion"
 import { ExternalLink, Github, ArrowUpRight } from "lucide-react"
 import { type Project } from "@/data/projects"
+import { cn } from "@/lib/utils"
 
 interface ProjectCardProps {
   project: Project
   index: number
   onSelect: (project: Project) => void
+  className?: string
 }
 
-export function ProjectCard({ project, index, onSelect }: ProjectCardProps) {
+export function ProjectCard({ project, index, onSelect, className }: ProjectCardProps) {
   return (
     <motion.article
-      initial={{ opacity: 0, y: 24 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: "-10% 0px" }}
-      transition={{ duration: 0.6, delay: (index % 3) * 0.1 }}
-      className="group relative flex flex-col justify-between rounded-xl border border-border bg-card/70 hover:border-foreground/40 hover:shadow-md transition-all duration-300 overflow-hidden cursor-pointer"
+      layout
+      initial={{ opacity: 0, y: 16 }}
+      animate={{ opacity: 1, y: 0 }}
+      exit={{ opacity: 0, scale: 0.96 }}
+      transition={{ duration: 0.35, delay: Math.min(index, 4) * 0.05 }}
+      className={cn(
+        "group relative h-full flex flex-col justify-between rounded-xl border border-border bg-card/70 hover:border-foreground/40 hover:shadow-md transition-all duration-300 overflow-hidden cursor-pointer select-none",
+        className,
+      )}
       data-cursor="project"
       onClick={() => onSelect(project)}
     >
