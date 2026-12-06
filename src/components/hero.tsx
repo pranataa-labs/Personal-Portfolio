@@ -30,7 +30,7 @@ export function Hero() {
         <div className="flex flex-wrap items-center justify-between gap-4 font-mono text-[11px] uppercase tracking-widest text-muted-foreground pb-8 border-b border-border/40">
           <div className="flex items-center gap-2">
             <span className="w-1.5 h-1.5 rounded-full bg-foreground" />
-            <span>FULL-STACK ARCHITECT & ML RESEARCHER</span>
+            <span>LEARNING WEB & MACHINE LEARNING</span>
           </div>
           <div>
             <span>[ {contact.coords} ] {contact.location}</span>
@@ -39,17 +39,17 @@ export function Hero() {
 
         {/* 21st DEV Animated Cycling Titles */}
         <AnimatedCycleHero
-          badgeText="Explore 2026 Production Catalog"
+          badgeText="Explore 2026 Learning Projects"
           badgeLink="#work"
-          leadPrefix="Engineering"
+          leadPrefix="Learning to build"
           titles={[
-            "robust web systems",
-            "smart workflows",
-            "ML audio pipelines",
-            "scalable backends",
-            "modern SaaS apps",
+            "web applications",
+            "machine learning",
+            "backend APIs",
+            "data scripts",
+            "practical tools",
           ]}
-          description="Software engineer building high-impact web applications, SaaS platforms, and machine learning models with Laravel, React, TypeScript, and Python."
+          description="Currently learning and practicing how to build web applications and machine learning experiments using Laravel, React, TypeScript, and Python."
           primaryCtaText="Selected Projects"
           primaryCtaLink="#work"
           secondaryCtaText="Contact Aria"
@@ -68,7 +68,7 @@ export function Hero() {
             className="md:col-span-5 relative group border border-border bg-card/80 backdrop-blur-xs rounded-xl p-6 sm:p-8 flex flex-col justify-between overflow-hidden shadow-xs hover:border-foreground/30 transition-all"
           >
             <div className="flex items-center justify-between mb-6">
-              <span className="font-mono text-xs uppercase tracking-widest text-muted-foreground">FOUNDER & LEAD</span>
+              <span className="font-mono text-xs uppercase tracking-widest text-muted-foreground">PERSONAL LAB</span>
               <span className="font-mono text-xs text-foreground bg-secondary px-2.5 py-1 rounded-sm">pranataa-labs</span>
             </div>
 
@@ -88,18 +88,18 @@ export function Hero() {
                   Muhammad Aria Sastra
                 </h3>
                 <p className="font-mono text-xs text-muted-foreground mt-1">
-                  Yogyakarta, ID • Software Engineer
+                  Yogyakarta, ID • Web & ML Learner
                 </p>
                 <p className="text-sm text-foreground/80 mt-3 leading-snug">
-                  Specializing in clean production handoffs, dual-sided apps, and strict architectural discipline.
+                  Documenting my learning journey through hands-on practice with web apps, APIs, and introductory machine learning.
                 </p>
               </div>
             </div>
 
             <div className="pt-6 mt-4 border-t border-border/60 flex items-center justify-between font-mono text-[11px] text-muted-foreground">
-              <span>ACTIVE STACK: LARAVEL / REACT / PYTHON</span>
+              <span>LEARNING: LARAVEL / REACT / PYTHON</span>
               <span className="flex items-center gap-1 text-foreground">
-                <Sparkles className="w-3.5 h-3.5" /> VERIFIED
+                <Sparkles className="w-3.5 h-3.5" /> IN PROGRESS
               </span>
             </div>
           </motion.div>
@@ -114,14 +114,14 @@ export function Hero() {
           >
             <div>
               <div className="flex items-center justify-between mb-4">
-                <span className="font-mono text-xs uppercase tracking-widest text-muted-foreground">CORE CAPABILITIES</span>
-                <span className="font-mono text-xs text-muted-foreground">9-STAGE WORKFLOW READY</span>
+                <span className="font-mono text-xs uppercase tracking-widest text-muted-foreground">LEARNING FOCUS</span>
+                <span className="font-mono text-xs text-muted-foreground">STEP-BY-STEP PRACTICE</span>
               </div>
               <h2 className="font-display text-2xl sm:text-3xl font-bold tracking-tight text-foreground">
-                Engineered for Performance & Scalability
+                Learning by Building Real Projects
               </h2>
               <p className="text-muted-foreground text-sm sm:text-base mt-2 max-w-xl">
-                Every repository strictly adheres to Conventional Commits, full-stack type safety, and responsive touch ergonomics with zero AI slop.
+                I learn best by building small, working projects—practicing clean git commits, basic type safety, and simple responsive layouts along the way.
               </p>
             </div>
 
@@ -130,30 +130,30 @@ export function Hero() {
               <div className="border border-border/60 rounded-lg p-3 bg-secondary/30">
                 <div className="flex items-center gap-2 text-foreground mb-1">
                   <Code2 className="w-4 h-4" />
-                  <span className="font-mono text-xs font-semibold">Dual-Sided Web</span>
+                  <span className="font-mono text-xs font-semibold">Web Development</span>
                 </div>
                 <p className="text-xs text-muted-foreground">
-                  Storefronts & obfuscated admin portals in Laravel & React.
+                  Practicing user interfaces and admin dashboards with Laravel & React.
                 </p>
               </div>
 
               <div className="border border-border/60 rounded-lg p-3 bg-secondary/30">
                 <div className="flex items-center gap-2 text-foreground mb-1">
                   <Database className="w-4 h-4" />
-                  <span className="font-mono text-xs font-semibold">Real-Time SaaS</span>
+                  <span className="font-mono text-xs font-semibold">Backend & APIs</span>
                 </div>
                 <p className="text-xs text-muted-foreground">
-                  Fleet telemetry, audio queue calling & WebSockets.
+                  Exploring databases, REST APIs, and basic real-time features.
                 </p>
               </div>
 
               <div className="border border-border/60 rounded-lg p-3 bg-secondary/30">
                 <div className="flex items-center gap-2 text-foreground mb-1">
                   <Terminal className="w-4 h-4" />
-                  <span className="font-mono text-xs font-semibold">ML & Crypto</span>
+                  <span className="font-mono text-xs font-semibold">Machine Learning</span>
                 </div>
                 <p className="text-xs text-muted-foreground">
-                  faster-whisper STT, Gemini multimodal & Stego LSB.
+                  Learning Python data analysis, audio STT, and introductory ML models.
                 </p>
               </div>
             </div>
