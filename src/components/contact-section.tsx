@@ -33,11 +33,11 @@ export function ContactSection() {
           {/* Main Headline Column */}
           <div className="lg:col-span-7 space-y-6">
             <h2 className="font-display text-4xl sm:text-6xl md:text-7xl font-bold tracking-tighter text-foreground leading-[1.05]">
-              Let’s architect something <span className="italic font-serif font-normal">impactful.</span>
+              Let’s learn and build <span className="italic font-serif font-normal">together.</span>
             </h2>
 
             <p className="text-muted-foreground text-base sm:text-lg max-w-xl leading-relaxed">
-              Available for full-stack engineering, web application development, machine learning integrations, and technical architecture consulting.
+              Always open to feedback, study collaborations, junior or internship opportunities, and conversations about web development and machine learning.
             </p>
 
             <div className="flex flex-wrap items-center gap-3 pt-4">
@@ -141,7 +141,7 @@ export function ContactSection() {
 
           <div className="flex items-center gap-2 text-foreground">
             <Sparkles className="w-3.5 h-3.5" />
-            <span>BUILT WITH REACT 19, TAILWIND V4 & WORKFLOW MASTER</span>
+            <span>LEARNING WEB & ML • BUILT WITH REACT 19 & TAILWIND V4</span>
           </div>
         </div>
       </div>

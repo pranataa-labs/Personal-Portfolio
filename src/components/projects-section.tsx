@@ -108,7 +108,7 @@ export function ProjectsSection() {
   return (
     <section id="work" className="py-20 md:py-28 border-b border-border bg-background">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <SectionLabel index="02">PRODUCTION WORKSPACE</SectionLabel>
+        <SectionLabel index="02">LEARNING PROJECTS</SectionLabel>
 
         {/* Section Header */}
         <div className="mt-3 flex flex-col md:flex-row md:items-end justify-between gap-6 pb-8 border-b border-border">
@@ -117,7 +117,7 @@ export function ProjectsSection() {
               Selected Projects & Systems
             </h2>
             <p className="text-muted-foreground text-sm sm:text-base mt-2 max-w-xl">
-              Real application architectures, dual-sided e-commerce platforms, real-time logistics portals, and machine learning research built under pranataa-labs.
+              Hands-on web apps, coursework experiments, and machine learning practice projects built while learning under pranataa-labs.
             </p>
           </div>
 

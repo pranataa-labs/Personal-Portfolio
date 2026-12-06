@@ -17,12 +17,12 @@ export interface AnimatedHeroProps {
 }
 
 function Hero({
-  badgeText = "Explore 2026 Engineering Portfolio",
+  badgeText = "Explore 2026 Learning Projects",
   badgeLink = "#work",
-  leadPrefix = "Architecting",
+  leadPrefix = "Learning to build",
   titles: customTitles,
-  description = "Full-stack engineer crafting resilient web architectures, intelligent ML pipelines, and production-grade applications under pranataa-labs.",
-  primaryCtaText = "View Selected Work",
+  description = "Currently learning and practicing how to build web applications and machine learning experiments using Laravel, React, TypeScript, and Python.",
+  primaryCtaText = "View Projects",
   primaryCtaLink = "#work",
   secondaryCtaText = "Get in Touch",
   secondaryCtaLink = "#contact",
@@ -32,11 +32,11 @@ function Hero({
   const titles = useMemo(
     () =>
       customTitles || [
-        "robust systems",
-        "smart workflows",
-        "modern web apps",
-        "ML pipelines",
-        "clean architectures",
+        "web apps",
+        "machine learning",
+        "backend APIs",
+        "data scripts",
+        "small tools",
       ],
     [customTitles]
   );
@@ -74,15 +74,15 @@ function Hero({
             </motion.div>
           )}
 
-          <div className="flex gap-4 flex-col items-center">
-            <h1 className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl max-w-4xl tracking-tighter text-center font-display font-medium leading-[1.08]">
+          <div className="w-full flex gap-4 flex-col items-center">
+            <h1 className="w-full text-3xl sm:text-5xl md:text-7xl lg:text-8xl max-w-5xl tracking-tighter text-center font-display font-medium leading-[1.08]">
               <span className="block text-foreground/80">{leadPrefix}</span>
-              <span className="relative flex w-full justify-center overflow-hidden text-center pb-2 pt-1 min-h-[1.25em]">
+              <span className="relative flex w-full justify-center overflow-hidden text-center pb-4 pt-1 min-h-[1.45em]">
                 &nbsp;
                 {titles.map((title, index) => (
                   <motion.span
                     key={index}
-                    className="absolute font-semibold text-foreground underline decoration-foreground/20 decoration-wavy underline-offset-8"
+                    className="absolute whitespace-nowrap font-semibold text-foreground underline decoration-foreground/20 decoration-wavy underline-offset-8"
                     initial={{ opacity: 0, y: "-100%" }}
                     transition={{ type: "spring", stiffness: 60, damping: 15 }}
                     animate={
