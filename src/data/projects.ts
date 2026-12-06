@@ -20,60 +20,21 @@ const GH = "https://github.com/pranataa-labs"
 
 export const projects: Project[] = [
   {
-    slug: "fleetpulse",
-    title: "FleetPulse",
-    tagline: "Multi-tenant delivery SaaS with live fleet tracking",
-    category: "SaaS",
-    year: "2026",
-    stack: ["Laravel", "Laravel Reverb", "WebSockets", "REST API", "MySQL"],
-    summary:
-      "A logistics platform for couriers and last-mile distributors. Customers track parcels on a public portal, dispatchers run operations from an internal desk, and field couriers work through a REST API built for an Android app.",
-    highlights: [
-      "Tenant isolation through a BelongsToTenant trait with global query scopes",
-      "Tenant resolved from subdomain, custom headers or the signed-in user",
-      "Live courier telemetry over Laravel Reverb WebSockets",
-      "Public tracking by waybill number or UUIDv4 token, with 1-tap WhatsApp to the courier",
-    ],
-    image: "./projects/fleetpulse.webp",
-    repo: `${GH}/FleetPulse`,
-  },
-
-  {
-    slug: "clinic-queue-management-system",
-    title: "Clinic Queue Management System",
-    tagline: "Polyclinic queue calling with audio synthesis and real-time TV display",
+    slug: "emeraude-botanica",
+    title: "Emeraude Botanica",
+    tagline: "Luxury skincare boutique and maison backoffice e-commerce",
     category: "Web App",
     year: "2026",
-    stack: ["Laravel", "Real-time", "Web Speech", "Tailwind CSS"],
+    stack: ["React 19", "TypeScript", "Vite 6", "Tailwind CSS v4", "Vitest"],
     summary:
-      "An integrated queue platform for polyclinics. Doctors call the next patient from an isolated examination console, waiting-room TV displays update instantly, and an audio engine announces ticket numbers aloud.",
+      "An e-commerce boutique for botanical skincare. State-driven routing keeps page transitions instant, and strict TypeScript types cover every product formula, cart and order entity.",
     highlights: [
-      "Doctor console for calling, recalling and skipping patients",
-      "Full-screen TV display optimized for healthcare waiting areas",
-      "Indonesian voice synthesis and WebRTC live intercom engine",
+      "Product formulas and flacon variants modelled end-to-end",
+      "Unit test suite verifying catalog integrity and order totals",
+      "Protected maison admin backoffice for catalog and fulfillment",
     ],
-    image: "./projects/clinic-queue.webp",
-    gallery: ["./projects/clinic-queue.webp", "./projects/clinic-console.webp"],
-    repo: `${GH}/Clinic-Queue-Management-System`,
-  },
-
-  {
-    slug: "village-information-system",
-    title: "Village Information System",
-    tagline: "Modern village administration and public citizen e-service portal",
-    category: "Web App",
-    year: "2026",
-    stack: ["Next.js 16", "TypeScript", "Tailwind CSS v4", "Prisma ORM", "MySQL"],
-    summary:
-      "A village e-service portal (SID) connecting citizens with municipal administration. Citizens request official permits online, track submission status in real time, and inspect village budget infographics.",
-    highlights: [
-      "Self-service citizen letter applications with NIK autofill",
-      "Real-time ticket tracking from validation to approved status",
-      "Municipal budget transparency ledger and demographic charts with Recharts",
-      "Staff administration backoffice with document verification desk",
-    ],
-    image: "./projects/village.webp",
-    repo: `${GH}/Village-Information-System`,
+    image: "./projects/emeraude.webp",
+    repo: `${GH}/Emeraude-Botanica`,
   },
 
   {
@@ -93,42 +54,6 @@ export const projects: Project[] = [
     image: "./projects/ohio.webp",
     gallery: ["./projects/ohio.webp", "./projects/ohio-pos.webp"],
     repo: `${GH}/Ohio-Caffe-Table-Menu`,
-  },
-
-  {
-    slug: "cellar-door-bookstore",
-    title: "Cellar Door Bookstore",
-    tagline: "Dual-sided independent bookstore and press application",
-    category: "Web App",
-    year: "2026",
-    stack: ["React 19", "Vite 6", "Tailwind CSS v4", "TypeScript", "Vitest"],
-    summary:
-      "A bookstore with a public storefront and an admin backoffice in one React app. Checkout auto-resolves addresses from postal codes to cut down on typing friction.",
-    highlights: [
-      "Storefront catalog with multi-facet filters and member cart",
-      "Admin backoffice for titles, inventory replenishment and orders",
-      "Postal-code autofill at checkout with strict validation",
-    ],
-    image: "./projects/cellar-door.webp",
-    repo: `${GH}/Cellar-Door-Bookstore`,
-  },
-
-  {
-    slug: "emeraude-botanica",
-    title: "Emeraude Botanica",
-    tagline: "Luxury skincare boutique and maison backoffice e-commerce",
-    category: "Web App",
-    year: "2026",
-    stack: ["React 19", "TypeScript", "Vite 6", "Tailwind CSS v4", "Vitest"],
-    summary:
-      "An e-commerce boutique for botanical skincare. State-driven routing keeps page transitions instant, and strict TypeScript types cover every product formula, cart and order entity.",
-    highlights: [
-      "Product formulas and flacon variants modelled end-to-end",
-      "Unit test suite verifying catalog integrity and order totals",
-      "Protected maison admin backoffice for catalog and fulfillment",
-    ],
-    image: "./projects/emeraude.webp",
-    repo: `${GH}/Emeraude-Botanica`,
   },
 
   {
@@ -185,6 +110,81 @@ export const projects: Project[] = [
     ],
     image: "./projects/eventix.webp",
     repo: `${GH}/Eventix-Theatre`,
+  },
+
+  {
+    slug: "cellar-door-bookstore",
+    title: "Cellar Door Bookstore",
+    tagline: "Dual-sided independent bookstore and press application",
+    category: "Web App",
+    year: "2026",
+    stack: ["React 19", "Vite 6", "Tailwind CSS v4", "TypeScript", "Vitest"],
+    summary:
+      "A bookstore with a public storefront and an admin backoffice in one React app. Checkout auto-resolves addresses from postal codes to cut down on typing friction.",
+    highlights: [
+      "Storefront catalog with multi-facet filters and member cart",
+      "Admin backoffice for titles, inventory replenishment and orders",
+      "Postal-code autofill at checkout with strict validation",
+    ],
+    image: "./projects/cellar-door.webp",
+    repo: `${GH}/Cellar-Door-Bookstore`,
+  },
+
+  {
+    slug: "fleetpulse",
+    title: "FleetPulse",
+    tagline: "Multi-tenant delivery SaaS with live fleet tracking",
+    category: "SaaS",
+    year: "2026",
+    stack: ["Laravel", "Laravel Reverb", "WebSockets", "REST API", "MySQL"],
+    summary:
+      "A logistics platform for couriers and last-mile distributors. Customers track parcels on a public portal, dispatchers run operations from an internal desk, and field couriers work through a REST API built for an Android app.",
+    highlights: [
+      "Tenant isolation through a BelongsToTenant trait with global query scopes",
+      "Tenant resolved from subdomain, custom headers or the signed-in user",
+      "Live courier telemetry over Laravel Reverb WebSockets",
+      "Public tracking by waybill number or UUIDv4 token, with 1-tap WhatsApp to the courier",
+    ],
+    image: "./projects/fleetpulse.webp",
+    repo: `${GH}/FleetPulse`,
+  },
+
+  {
+    slug: "clinic-queue-management-system",
+    title: "Clinic Queue Management System",
+    tagline: "Polyclinic queue calling with audio synthesis and real-time TV display",
+    category: "Web App",
+    year: "2026",
+    stack: ["Laravel", "Real-time", "Web Speech", "Tailwind CSS"],
+    summary:
+      "An integrated queue platform for polyclinics. Doctors call the next patient from an isolated examination console, waiting-room TV displays update instantly, and an audio engine announces ticket numbers aloud.",
+    highlights: [
+      "Doctor console for calling, recalling and skipping patients",
+      "Full-screen TV display optimized for healthcare waiting areas",
+      "Indonesian voice synthesis and WebRTC live intercom engine",
+    ],
+    image: "./projects/clinic-queue.webp",
+    gallery: ["./projects/clinic-queue.webp", "./projects/clinic-console.webp"],
+    repo: `${GH}/Clinic-Queue-Management-System`,
+  },
+
+  {
+    slug: "village-information-system",
+    title: "Village Information System",
+    tagline: "Modern village administration and public citizen e-service portal",
+    category: "Web App",
+    year: "2026",
+    stack: ["Next.js 16", "TypeScript", "Tailwind CSS v4", "Prisma ORM", "MySQL"],
+    summary:
+      "A village e-service portal (SID) connecting citizens with municipal administration. Citizens request official permits online, track submission status in real time, and inspect village budget infographics.",
+    highlights: [
+      "Self-service citizen letter applications with NIK autofill",
+      "Real-time ticket tracking from validation to approved status",
+      "Municipal budget transparency ledger and demographic charts with Recharts",
+      "Staff administration backoffice with document verification desk",
+    ],
+    image: "./projects/village.webp",
+    repo: `${GH}/Village-Information-System`,
   },
 
   {
