@@ -20,6 +20,25 @@ const GH = "https://github.com/pranataa-labs"
 
 export const projects: Project[] = [
   {
+    slug: "apex-gear",
+    title: "Apex Gear",
+    tagline: "Sports equipment storefront with WhatsApp checkout & admin inventory",
+    category: "Web App",
+    year: "2026",
+    stack: ["Laravel Rust", "Inertia v3", "React 19", "TypeScript", "Tailwind CSS v4"],
+    summary:
+      "A sports equipment storefront built with Laravel for Rust, Inertia v3, and React. Features category and SKU filtering, variant selection, WhatsApp checkout with promo codes, order tracking, and a responsive admin inventory dashboard.",
+    highlights: [
+      "Dynamic 3-slide hero showcase with a built-in mobile frame preview (/mobile-preview)",
+      "Catalog filtering, SKU search, size/grip variants, and WhatsApp checkout with promo codes",
+      "Order tracking (/track-order) with transfer proof upload and WhatsApp receipt dispatch",
+      "Role-protected admin sidebar dashboard for products, quick stock edits, orders, and vouchers",
+    ],
+    image: "./projects/apex-gear.webp",
+    repo: `${GH}/apex-gear`,
+  },
+
+  {
     slug: "emeraude-botanica",
     title: "Emeraude Botanica",
     tagline: "Luxury skincare boutique and maison backoffice e-commerce",
