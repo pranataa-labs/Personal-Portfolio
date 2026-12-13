@@ -379,6 +379,86 @@ export type Certificate = {
 
 export const certificates: Certificate[] = [
   {
+    id: "ibm-fundamentals-ai-agents",
+    title: "Fundamentals of AI Agents",
+    courseCode: "Learning Path",
+    issuer: "Cognitive Class",
+    organization: "Powered by IBM Skills Network",
+    issueDate: "December 13, 2026",
+    verificationUrl: "https://cognitiveclass.ai/certificates/45433295-f4a3-4e5e-ad4d-e302be974dd5",
+    image: "./certificates/ibm-fundamentals-ai-agents.webp",
+    imagePng: "./certificates/ibm-fundamentals-ai-agents.png",
+    skills: ["AI Agents", "LangGraph", "LangChain", "ReAct", "Tool Calling", "LLMs"],
+    description:
+      "Certificate of completion for all courses in the Fundamentals of AI Agents learning path on cognitiveclass.ai, powered by IBM Skills Network. Covers building LLM tools, ReAct agents from scratch, and reflection workflows.",
+    highlights: [
+      "Build and execute custom tools for Large Language Models (LLMs)",
+      "Build reasoning and acting AI agents using the ReAct pattern from scratch",
+      "Implement reflection loops in LangGraph and tool calling with LangChain",
+      "Hands-on practice with Reflexion Agent 101 and AI math assistant workflows",
+    ],
+  },
+  {
+    id: "ibm-gpxx0wtien",
+    title: "Train a Hotdog Image Recognition Model with Python",
+    courseCode: "GPXX0WTIEN",
+    issuer: "Cognitive Class",
+    organization: "Powered by IBM Developer Skills Network",
+    issueDate: "December 13, 2026",
+    verificationUrl: "https://courses.cognitiveclass.ai/certificates/71726ea6882e4e3b89079896c23ba431",
+    image: "./certificates/ibm-hotdog-image-recognition.webp",
+    imagePng: "./certificates/ibm-hotdog-image-recognition.png",
+    skills: ["Python", "Image Recognition", "Computer Vision", "Machine Learning"],
+    description:
+      "Certificate of completion and passing grade in Train a Hotdog Image Recognition Model with Python (GPXX0WTIEN), provided by IBM via Cognitive Class. Introduces practical image classification workflows using Python.",
+    highlights: [
+      "Preparing and organizing labeled image datasets in Python",
+      "Training an introductory binary image classification model",
+      "Evaluating model predictions on unseen sample images",
+      "Guided machine learning practice via IBM Developer Skills Network",
+    ],
+  },
+  {
+    id: "ibm-db0101en",
+    title: "SQL and Relational Databases 101",
+    courseCode: "DB0101EN",
+    issuer: "Cognitive Class",
+    organization: "Powered by IBM Skills Network",
+    issueDate: "December 13, 2026",
+    verificationUrl: "https://courses.cognitiveclass.ai/certificates/33c62a0038cd482bb90a602103b956b0",
+    image: "./certificates/ibm-sql-relational-databases.webp",
+    imagePng: "./certificates/ibm-sql-relational-databases.png",
+    skills: ["SQL", "Relational Databases", "DDL & DML", "Joins", "Querying"],
+    description:
+      "Certificate of completion and passing grade in SQL and Relational Databases 101 (DB0101EN), provided by IBM Skills Network via Cognitive Class. Covers foundational relational database modeling and SQL querying.",
+    highlights: [
+      "Relational database concepts, tables, primary keys, and foreign keys",
+      "Core SQL statements: SELECT, INSERT, UPDATE, DELETE, and filtering",
+      "Sorting, grouping, pattern matching, and built-in SQL functions",
+      "Combining multiple tables with subqueries and joins",
+    ],
+  },
+  {
+    id: "ibm-bd0141en",
+    title: "Accessing Hadoop Data Using Hive",
+    courseCode: "BD0141EN",
+    issuer: "Cognitive Class",
+    organization: "Powered by IBM Developer Skills Network",
+    issueDate: "December 13, 2026",
+    verificationUrl: "https://courses.cognitiveclass.ai/certificates/5b4f431d1c0d402380946991616546fe",
+    image: "./certificates/ibm-hadoop-hive.webp",
+    imagePng: "./certificates/ibm-hadoop-hive.png",
+    skills: ["Apache Hive", "Hadoop", "HiveQL", "Big Data", "Data Querying"],
+    description:
+      "Certificate of completion and passing grade in Accessing Hadoop Data Using Hive (BD0141EN), provided by IBM via Cognitive Class. Introduces querying and managing structured datasets in Hadoop with HiveQL.",
+    highlights: [
+      "Overview of Apache Hive architecture on top of Hadoop",
+      "Creating Hive tables and loading structured datasets from HDFS",
+      "Writing HiveQL queries to filter, aggregate, and inspect data",
+      "Partitioning concepts and introductory data warehousing workflows",
+    ],
+  },
+  {
     id: "ibm-da0101en",
     title: "Data Analysis with Python",
     courseCode: "DA0101EN",
@@ -390,7 +470,7 @@ export const certificates: Certificate[] = [
     imagePng: "./certificates/ibm-data-analysis-python.png",
     skills: ["Python", "Pandas", "NumPy", "Data Wrangling", "EDA", "Scikit-learn"],
     description:
-      "Official certificate of completion and passing grade in Data Analysis with Python (DA0101EN), provided by IBM via Cognitive Class. Validates practical capabilities in exploratory data analysis, regression modeling, and machine learning pipelines.",
+      "Official certificate of completion and passing grade in Data Analysis with Python (DA0101EN), provided by IBM via Cognitive Class. Covers exploratory data analysis, regression modeling, and introductory machine learning pipelines.",
     highlights: [
       "Data wrangling: handling missing values, data formatting, normalization and binning with Pandas",
       "Exploratory Data Analysis (EDA): descriptive statistics, groupby, ANOVA, correlation and heatmaps",
