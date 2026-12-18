@@ -566,6 +566,8 @@ export const certificates: Certificate[] = [
     organization: "Powered by IBM Developer Skills Network",
     issueDate: "December 17, 2026",
     verificationUrl: "https://courses.cognitiveclass.ai/certificates/9cd5b04838fb48d6aab93d2f4e3dc7bb",
+    image: "./certificates/ibm-microservices-istio.webp",
+    imagePng: "./certificates/ibm-microservices-istio.png",
     skills: ["Microservices", "Istio", "Kubernetes", "IBM Cloud", "Service Mesh"],
     description:
       "Certificate of completion and passing grade in Getting started with Microservices with Istio and IBM Cloud Kubernetes Service (CO0301EN), provided by IBM via Cognitive Class.",
@@ -584,6 +586,8 @@ export const certificates: Certificate[] = [
     organization: "Powered by IBM Developer Skills Network",
     issueDate: "December 17, 2026",
     verificationUrl: "https://courses.cognitiveclass.ai/certificates/bb08a7a362ec4c568c15d0c51b71761a",
+    image: "./certificates/ibm-containers-kubernetes-openshift.webp",
+    imagePng: "./certificates/ibm-containers-kubernetes-openshift.png",
     skills: ["Containers", "Docker", "Kubernetes", "OpenShift", "Cloud Native"],
     description:
       "Certificate of completion and passing grade in Introduction to Containers, Kubernetes, and OpenShift (CC0201EN), provided by IBM via Cognitive Class.",
