@@ -370,14 +370,34 @@ export type Certificate = {
   organization: string
   issueDate: string
   verificationUrl: string
-  image: string
-  imagePng: string
+  image?: string
+  imagePng?: string
   skills: string[]
   description: string
   highlights: string[]
 }
 
 export const certificates: Certificate[] = [
+  {
+    id: "ibm-da0101en",
+    title: "Data Analysis with Python",
+    courseCode: "DA0101EN",
+    issuer: "Cognitive Class",
+    organization: "Powered by IBM Developer Skills Network",
+    issueDate: "December 17, 2024",
+    verificationUrl: "https://courses.cognitiveclass.ai/certificates/7b6659f456ca4e94b877d13de70161e5",
+    image: "./certificates/ibm-data-analysis-python.webp",
+    imagePng: "./certificates/ibm-data-analysis-python.png",
+    skills: ["Python", "Pandas", "NumPy", "Data Wrangling", "EDA", "Scikit-learn"],
+    description:
+      "Official certificate of completion and passing grade in Data Analysis with Python (DA0101EN), provided by IBM via Cognitive Class. Covers exploratory data analysis, regression modeling, and introductory machine learning pipelines.",
+    highlights: [
+      "Data wrangling: handling missing values, data formatting, normalization and binning with Pandas",
+      "Exploratory Data Analysis (EDA): descriptive statistics, groupby, ANOVA, correlation and heatmaps",
+      "Model development: Simple & Multiple Linear Regression, Polynomial Regression, and Pipelines",
+      "Model evaluation: Mean Squared Error (MSE), R² metrics, overfitting diagnosis, and Ridge Regression",
+    ],
+  },
   {
     id: "ibm-computer-vision-pytorch",
     title: "Computer Vision Hands-on with PyTorch",
@@ -396,66 +416,6 @@ export const certificates: Certificate[] = [
       "Vision Transformers for image classification and U-Squared Net portrait drawing",
       "Cancer image detection workshop and foundational PyTorch ML workflows",
       "Deploying a Computer Vision application in a serverless environment",
-    ],
-  },
-  {
-    id: "ibm-co0401en",
-    title: "Beyond the Basics: Istio and IBM Cloud Kubernetes Service",
-    courseCode: "CO0401EN",
-    issuer: "Cognitive Class",
-    organization: "Powered by IBM Developer Skills Network",
-    issueDate: "December 14, 2026",
-    verificationUrl: "https://courses.cognitiveclass.ai/certificates/bc0b83c501914e779a577396946c69d7",
-    image: "./certificates/ibm-istio-kubernetes.webp",
-    imagePng: "./certificates/ibm-istio-kubernetes.png",
-    skills: ["Istio", "Kubernetes", "Service Mesh", "Cloud Native", "IBM Cloud"],
-    description:
-      "Certificate of completion and passing grade in Beyond the Basics: Istio and IBM Cloud Kubernetes Service (CO0401EN), provided by IBM via Cognitive Class. Introduces service mesh traffic management, observability, and Kubernetes orchestration.",
-    highlights: [
-      "Deploying and managing microservices on IBM Cloud Kubernetes Service",
-      "Configuring Istio service mesh routing, traffic shifting, and fault injection",
-      "Observability, telemetry, and policy enforcement across containerized workloads",
-      "Hands-on cloud-native architecture practice via Cognitive Class",
-    ],
-  },
-  {
-    id: "ibm-bd0111en",
-    title: "Hadoop 101",
-    courseCode: "BD0111EN",
-    issuer: "Cognitive Class",
-    organization: "Powered by IBM Developer Skills Network",
-    issueDate: "December 14, 2026",
-    verificationUrl: "https://courses.cognitiveclass.ai/certificates/60f54d8ff57c455b8ab48bc391183bc2",
-    image: "./certificates/ibm-hadoop-101.webp",
-    imagePng: "./certificates/ibm-hadoop-101.png",
-    skills: ["Hadoop", "HDFS", "MapReduce", "Big Data", "Distributed Systems"],
-    description:
-      "Certificate of completion and passing grade in Hadoop 101 (BD0111EN), provided by IBM via Cognitive Class. Covers foundational distributed storage with HDFS, MapReduce processing, and the core Hadoop ecosystem.",
-    highlights: [
-      "Understanding distributed storage architecture with Hadoop Distributed File System (HDFS)",
-      "Core MapReduce concepts for parallel batch data processing",
-      "Overview of Hadoop ecosystem components and cluster roles",
-      "Introductory big-data workflow exercises via IBM Developer Skills Network",
-    ],
-  },
-  {
-    id: "ibm-bd0101en",
-    title: "Big Data 101",
-    courseCode: "BD0101EN",
-    issuer: "Cognitive Class",
-    organization: "Powered by IBM Developer Skills Network",
-    issueDate: "December 14, 2026",
-    verificationUrl: "https://courses.cognitiveclass.ai/certificates/6af43a53c5fa467c9f9129a03f461ff7",
-    image: "./certificates/ibm-big-data-101.webp",
-    imagePng: "./certificates/ibm-big-data-101.png",
-    skills: ["Big Data", "Data Engineering", "Analytics", "Distributed Computing"],
-    description:
-      "Certificate of completion and passing grade in Big Data 101 (BD0101EN), provided by IBM via Cognitive Class. Introduces core big-data characteristics, architectures, and real-world analytical use cases.",
-    highlights: [
-      "Core concepts of Big Data: Volume, Velocity, Variety, and Veracity",
-      "Foundational data platforms and distributed processing concepts",
-      "Exploring real-world big-data analytics patterns and case studies",
-      "Introductory data engineering curriculum via IBM Developer Skills Network",
     ],
   },
   {
@@ -499,6 +459,26 @@ export const certificates: Certificate[] = [
     ],
   },
   {
+    id: "ibm-bd0101en",
+    title: "Big Data 101",
+    courseCode: "BD0101EN",
+    issuer: "Cognitive Class",
+    organization: "Powered by IBM Developer Skills Network",
+    issueDate: "December 14, 2026",
+    verificationUrl: "https://courses.cognitiveclass.ai/certificates/6af43a53c5fa467c9f9129a03f461ff7",
+    image: "./certificates/ibm-big-data-101.webp",
+    imagePng: "./certificates/ibm-big-data-101.png",
+    skills: ["Big Data", "Data Engineering", "Analytics", "Distributed Computing"],
+    description:
+      "Certificate of completion and passing grade in Big Data 101 (BD0101EN), provided by IBM via Cognitive Class. Introduces core big-data characteristics, architectures, and real-world analytical use cases.",
+    highlights: [
+      "Core concepts of Big Data: Volume, Velocity, Variety, and Veracity",
+      "Foundational data platforms and distributed processing concepts",
+      "Exploring real-world big-data analytics patterns and case studies",
+      "Introductory data engineering curriculum via IBM Developer Skills Network",
+    ],
+  },
+  {
     id: "ibm-db0101en",
     title: "SQL and Relational Databases 101",
     courseCode: "DB0101EN",
@@ -539,23 +519,79 @@ export const certificates: Certificate[] = [
     ],
   },
   {
-    id: "ibm-da0101en",
-    title: "Data Analysis with Python",
-    courseCode: "DA0101EN",
+    id: "ibm-bd0111en",
+    title: "Hadoop 101",
+    courseCode: "BD0111EN",
     issuer: "Cognitive Class",
     organization: "Powered by IBM Developer Skills Network",
-    issueDate: "December 17, 2024",
-    verificationUrl: "https://courses.cognitiveclass.ai/certificates/7b6659f456ca4e94b877d13de70161e5",
-    image: "./certificates/ibm-data-analysis-python.webp",
-    imagePng: "./certificates/ibm-data-analysis-python.png",
-    skills: ["Python", "Pandas", "NumPy", "Data Wrangling", "EDA", "Scikit-learn"],
+    issueDate: "December 14, 2026",
+    verificationUrl: "https://courses.cognitiveclass.ai/certificates/60f54d8ff57c455b8ab48bc391183bc2",
+    image: "./certificates/ibm-hadoop-101.webp",
+    imagePng: "./certificates/ibm-hadoop-101.png",
+    skills: ["Hadoop", "HDFS", "MapReduce", "Big Data", "Distributed Systems"],
     description:
-      "Official certificate of completion and passing grade in Data Analysis with Python (DA0101EN), provided by IBM via Cognitive Class. Covers exploratory data analysis, regression modeling, and introductory machine learning pipelines.",
+      "Certificate of completion and passing grade in Hadoop 101 (BD0111EN), provided by IBM via Cognitive Class. Covers foundational distributed storage with HDFS, MapReduce processing, and the core Hadoop ecosystem.",
     highlights: [
-      "Data wrangling: handling missing values, data formatting, normalization and binning with Pandas",
-      "Exploratory Data Analysis (EDA): descriptive statistics, groupby, ANOVA, correlation and heatmaps",
-      "Model development: Simple & Multiple Linear Regression, Polynomial Regression, and Pipelines",
-      "Model evaluation: Mean Squared Error (MSE), R² metrics, overfitting diagnosis, and Ridge Regression",
+      "Understanding distributed storage architecture with Hadoop Distributed File System (HDFS)",
+      "Core MapReduce concepts for parallel batch data processing",
+      "Overview of Hadoop ecosystem components and cluster roles",
+      "Introductory big-data workflow exercises via IBM Developer Skills Network",
+    ],
+  },
+  {
+    id: "ibm-co0401en",
+    title: "Beyond the Basics: Istio and IBM Cloud Kubernetes Service",
+    courseCode: "CO0401EN",
+    issuer: "Cognitive Class",
+    organization: "Powered by IBM Developer Skills Network",
+    issueDate: "December 14, 2026",
+    verificationUrl: "https://courses.cognitiveclass.ai/certificates/bc0b83c501914e779a577396946c69d7",
+    image: "./certificates/ibm-istio-kubernetes.webp",
+    imagePng: "./certificates/ibm-istio-kubernetes.png",
+    skills: ["Istio", "Kubernetes", "Service Mesh", "Cloud Native", "IBM Cloud"],
+    description:
+      "Certificate of completion and passing grade in Beyond the Basics: Istio and IBM Cloud Kubernetes Service (CO0401EN), provided by IBM via Cognitive Class. Introduces service mesh traffic management, observability, and Kubernetes orchestration.",
+    highlights: [
+      "Deploying and managing microservices on IBM Cloud Kubernetes Service",
+      "Configuring Istio service mesh routing, traffic shifting, and fault injection",
+      "Observability, telemetry, and policy enforcement across containerized workloads",
+      "Hands-on cloud-native architecture practice via Cognitive Class",
+    ],
+  },
+  {
+    id: "ibm-co0301en",
+    title: "Getting started with Microservices with Istio and IBM Cloud Kubernetes Service",
+    courseCode: "CO0301EN",
+    issuer: "Cognitive Class",
+    organization: "Powered by IBM Developer Skills Network",
+    issueDate: "December 17, 2026",
+    verificationUrl: "https://courses.cognitiveclass.ai/certificates/9cd5b04838fb48d6aab93d2f4e3dc7bb",
+    skills: ["Microservices", "Istio", "Kubernetes", "IBM Cloud", "Service Mesh"],
+    description:
+      "Certificate of completion and passing grade in Getting started with Microservices with Istio and IBM Cloud Kubernetes Service (CO0301EN), provided by IBM via Cognitive Class.",
+    highlights: [
+      "Microservices architecture fundamentals on Kubernetes",
+      "Connecting and managing services with Istio",
+      "Traffic routing and telemetry basics in IBM Cloud Kubernetes Service",
+      "Hands-on cloud-native labs via IBM Developer Skills Network",
+    ],
+  },
+  {
+    id: "ibm-cc0201en",
+    title: "Introduction to Containers, Kubernetes, and OpenShift",
+    courseCode: "CC0201EN",
+    issuer: "Cognitive Class",
+    organization: "Powered by IBM Developer Skills Network",
+    issueDate: "December 17, 2026",
+    verificationUrl: "https://courses.cognitiveclass.ai/certificates/bb08a7a362ec4c568c15d0c51b71761a",
+    skills: ["Containers", "Docker", "Kubernetes", "OpenShift", "Cloud Native"],
+    description:
+      "Certificate of completion and passing grade in Introduction to Containers, Kubernetes, and OpenShift (CC0201EN), provided by IBM via Cognitive Class.",
+    highlights: [
+      "Container fundamentals, images, and registries",
+      "Kubernetes orchestration concepts: pods, deployments, and services",
+      "Scaling and managing applications on Red Hat OpenShift",
+      "Introductory container workflow labs via IBM Developer Skills Network",
     ],
   },
 ]

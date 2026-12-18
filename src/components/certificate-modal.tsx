@@ -50,13 +50,15 @@ export function CertificateModal({ certificate, open, onOpenChange }: Certificat
           </div>
 
           {/* Certificate Full Visual */}
-          <div className="relative shrink-0 rounded-xl overflow-hidden border border-border bg-neutral-950/90 p-2 sm:p-4 aspect-16/10 flex items-center justify-center shadow-inner group">
-            <img
-              src={certificate.image}
-              alt={certificate.title}
-              className="w-full h-full object-contain rounded-lg"
-            />
-          </div>
+          {certificate.image && (
+            <div className="relative shrink-0 rounded-xl overflow-hidden border border-border bg-neutral-950/90 p-2 sm:p-4 aspect-16/10 flex items-center justify-center shadow-inner group">
+              <img
+                src={certificate.image}
+                alt={certificate.title}
+                className="w-full h-full object-contain rounded-lg"
+              />
+            </div>
+          )}
 
           {/* Description & Competencies */}
           <div className="space-y-4">
@@ -94,14 +96,20 @@ export function CertificateModal({ certificate, open, onOpenChange }: Certificat
 
           {/* Footer Actions */}
           <div className="flex flex-wrap items-center justify-between gap-3 border-t border-border pt-4">
-            <a
-              href={certificate.imagePng}
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex items-center gap-1.5 font-mono text-xs text-muted-foreground hover:text-foreground hover:underline"
-            >
-              <FileText className="w-3.5 h-3.5" /> View Original Resolution (PNG)
-            </a>
+            {certificate.imagePng ? (
+              <a
+                href={certificate.imagePng}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-1.5 font-mono text-xs text-muted-foreground hover:text-foreground hover:underline"
+              >
+                <FileText className="w-3.5 h-3.5" /> View Original Resolution (PNG)
+              </a>
+            ) : (
+              <span className="font-mono text-xs text-muted-foreground">
+                Verified via Cognitive Class
+              </span>
+            )}
 
             <div className="flex items-center gap-3">
               <Dialog.Close asChild>

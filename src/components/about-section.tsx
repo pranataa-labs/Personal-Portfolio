@@ -210,13 +210,24 @@ export function AboutSection() {
                       onClick={() => handleOpenCert(cert)}
                       className="relative aspect-16/10 rounded-lg overflow-hidden border border-border/80 bg-neutral-950/80 cursor-pointer group/thumb"
                     >
-                      <img
-                        src={cert.image}
-                        alt={cert.title}
-                        loading="lazy"
-                        decoding="async"
-                        className="w-full h-full object-cover transition-transform duration-300 group-hover/thumb:scale-105 opacity-95 group-hover/thumb:opacity-100"
-                      />
+                      {cert.image ? (
+                        <img
+                          src={cert.image}
+                          alt={cert.title}
+                          loading="lazy"
+                          decoding="async"
+                          className="w-full h-full object-cover transition-transform duration-300 group-hover/thumb:scale-105 opacity-95 group-hover/thumb:opacity-100"
+                        />
+                      ) : (
+                        <div className="w-full h-full flex flex-col items-center justify-center p-4 text-center bg-secondary/30">
+                          <span className="font-mono text-lg font-bold tracking-widest text-foreground/70">
+                            {cert.courseCode}
+                          </span>
+                          <span className="font-mono text-[10px] text-muted-foreground mt-1">
+                            {cert.issuer} · IBM Skills Network
+                          </span>
+                        </div>
+                      )}
                       <div className="absolute inset-0 bg-background/60 opacity-0 group-hover/thumb:opacity-100 transition-opacity flex items-center justify-center gap-1.5 text-xs font-mono font-medium text-foreground backdrop-blur-xs">
                         <Maximize2 className="w-3.5 h-3.5" /> Expand Certificate
                       </div>
