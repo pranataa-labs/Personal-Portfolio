@@ -353,7 +353,7 @@ export const workflow = [
 ]
 
 export const contact = {
-  email: "hello@ariasastra.com",
+  email: "ariasastra3753@gmail.com",
   instagram: "https://www.instagram.com/pranata_yz/",
   instagramHandle: "@pranata_yz",
   github: GH,
