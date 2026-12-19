@@ -135,13 +135,13 @@ export function ContactSection() {
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-xs text-muted-foreground">
           <div className="flex items-center gap-2">
             <span>© {new Date().getFullYear()} MUHAMMAD ARIA SASTRA</span>
-            <span>•</span>
+            <span>|</span>
             <span>PRANATAA-LABS</span>
           </div>
 
           <div className="flex items-center gap-2 text-foreground">
             <Sparkles className="w-3.5 h-3.5" />
-            <span>LEARNING WEB & ML • BUILT WITH REACT 19 & TAILWIND V4</span>
+            <span>LEARNING WEB & ML | BUILT WITH REACT 19 & TAILWIND V4</span>
           </div>
         </div>
       </div>
