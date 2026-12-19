@@ -379,6 +379,46 @@ export type Certificate = {
 
 export const certificates: Certificate[] = [
   {
+    id: "ibm-data-analyst-career-prep",
+    title: "Data Analyst: Career Preparation",
+    courseCode: "Learning Path",
+    issuer: "Cognitive Class",
+    organization: "Powered by IBM Skills Network",
+    issueDate: "December 19, 2026",
+    verificationUrl: "https://cognitiveclass.ai/certificates/4bf2988b-9e48-4067-b060-8e859301e01e",
+    image: "./certificates/ibm-data-analyst-career-prep.webp",
+    imagePng: "./certificates/ibm-data-analyst-career-prep.png",
+    skills: ["Data Analysis", "Python", "SQL", "Tableau", "Data Wrangling"],
+    description:
+      "Certificate of completion for all courses in the Data Analyst: Career Preparation learning path on cognitiveclass.ai, powered by IBM Skills Network. Covers Python data analysis, SQL, spreadsheet analysis, Tableau dashboards, and data wrangling.",
+    highlights: [
+      "Data Analysis with Python & Data Wrangling using Python",
+      "SQL and Relational Databases 101 & Python for Data Science",
+      "Analyzing Spreadsheet Data with Python",
+      "Creating Charts and Dashboards using Tableau",
+    ],
+  },
+  {
+    id: "ibm-py0101en",
+    title: "Python 101 for Data Science",
+    courseCode: "PY0101EN",
+    issuer: "Cognitive Class",
+    organization: "Powered by IBM Developer Skills Network",
+    issueDate: "December 19, 2026",
+    verificationUrl: "https://courses.cognitiveclass.ai/certificates/0e9b444281c944d58f56a796c453b018",
+    image: "./certificates/ibm-python-101-data-science.webp",
+    imagePng: "./certificates/ibm-python-101-data-science.png",
+    skills: ["Python", "Data Science", "Pandas", "NumPy", "Data Structures"],
+    description:
+      "Certificate of completion and passing grade in Python 101 for Data Science (PY0101EN), provided by IBM via Cognitive Class. Covers Python programming fundamentals, data structures, and working with data using Pandas and NumPy.",
+    highlights: [
+      "Python basics: types, expressions, variables, and string operations",
+      "Data structures: lists, tuples, dictionaries, and sets",
+      "Programming fundamentals: conditions, loops, functions, and objects",
+      "Working with data in Python using Pandas, NumPy, and file I/O",
+    ],
+  },
+  {
     id: "ibm-da0101en",
     title: "Data Analysis with Python",
     courseCode: "DA0101EN",
