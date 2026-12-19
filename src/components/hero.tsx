@@ -29,7 +29,6 @@ export function Hero() {
         {/* Top Coordinates & Metadata Bar */}
         <div className="flex flex-wrap items-center justify-between gap-4 font-mono text-[11px] uppercase tracking-widest text-muted-foreground pb-8 border-b border-border/40">
           <div className="flex items-center gap-2">
-            <span className="w-1.5 h-1.5 rounded-full bg-foreground" />
             <span>LEARNING WEB & MACHINE LEARNING</span>
           </div>
           <div>
