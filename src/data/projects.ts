@@ -459,6 +459,25 @@ export const certificates: Certificate[] = [
     ],
   },
   {
+    id: "ibm-agentic-ai-hands-on",
+    title: "Agentic AI Hands-on",
+    courseCode: "Learning Path",
+    issuer: "Cognitive Class",
+    organization: "Powered by IBM Skills Network",
+    issueDate: "December 19, 2026",
+    verificationUrl: "https://cognitiveclass.ai/certificates/035d3205-d882-41fb-a818-ef7b6a7e56d8",
+    image: "./certificates/ibm-agentic-ai-hands-on.webp",
+    imagePng: "./certificates/ibm-agentic-ai-hands-on.png",
+    skills: ["Agentic AI", "AI Agents", "LLMs", "Tool Calling", "Workflows"],
+    description:
+      "Certificate of completion for all courses in the Agentic AI Hands-on learning path on cognitiveclass.ai, powered by IBM Skills Network.",
+    highlights: [
+      "Completed all courses in the Agentic AI Hands-on learning path",
+      "Hands-on practice building agentic AI workflows and LLM integrations",
+      "Issued by Cognitive Class, powered by IBM Skills Network",
+    ],
+  },
+  {
     id: "ibm-fundamentals-ai-agents",
     title: "Fundamentals of AI Agents",
     courseCode: "Learning Path",
