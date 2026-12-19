@@ -39,6 +39,26 @@ export const projects: Project[] = [
   },
 
   {
+    slug: "try-the-look",
+    title: "Try the Look",
+    tagline: "Editorial fashion lookbook & studio archive with Midtrans Snap checkout",
+    category: "Web App",
+    year: "2026",
+    stack: ["Laravel Rust", "Inertia.js", "React 19", "TypeScript", "SQLite"],
+    summary:
+      "An interactive editorial lookbook and fashion commerce platform built with Laravel for Rust, Inertia.js, React 19, Tailwind CSS, Motion, and SQLite. Features a circular 10-look showcase stage, synchronized garment cards, bundle discounts, Midtrans Snap checkout, and an admin analytics dashboard.",
+    highlights: [
+      "Circular 10-look character stage with drag, keyboard, and auto-play navigation synced to garment cards",
+      "Categorized studio catalog with horizontal shelves, size selection (XS-XL), and automatic 10% complete-look bundle discount",
+      "Midtrans Snap checkout (QRIS, GoPay, VA, Card) with SHA-512 signature verification and atomic stock reservation",
+      "Customer order portal and role-protected admin panel with 7-day revenue analytics, restock actions, and safe CSV export",
+    ],
+    image: "./projects/try-the-look.webp",
+    gallery: ["./projects/try-the-look.webp", "./projects/try-the-look-07.webp"],
+    repo: `${GH}/try-the-look`,
+  },
+
+  {
     slug: "emeraude-botanica",
     title: "Emeraude Botanica",
     tagline: "Luxury skincare boutique and maison backoffice e-commerce",
